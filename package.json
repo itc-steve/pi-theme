@@ -1,6 +1,6 @@
 {
   "name": "@itc-steve/pi-theme",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "description": "Personal Pi Theme",
   "keywords": [
     "pi-package",
@@ -32,6 +32,7 @@
     "themes",
     "assets",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "scripts": {

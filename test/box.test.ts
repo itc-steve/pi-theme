@@ -63,7 +63,7 @@ describe("BoxedEditor", () => {
     const out = ed.render(30);
     assert.ok(out[0]!.startsWith("╭─ ⠸ gpt-5 "));
     assert.equal(out.at(-1), "╰" + "─".repeat(28) + "╯");
-    for (const l of out) assert.equal(stripAnsi(l).length, 30);
+    for (const l of out) assert.equal(visibleWidth(l), 30);
     assert.ok(stripAnsi(out[1]!).includes("hello"));
   });
 
